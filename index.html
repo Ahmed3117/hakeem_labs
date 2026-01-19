@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مختبرات الحكيم الطبية | دقة، ثقة، رعاية</title>
+    <meta name="description"
+        content="مختبرات الحكيم الطبية تقدم أفضل خدمات التحاليل الطبية في المملكة العربية السعودية مع خدمة الزيارات المنزلية والنتائج الفورية.">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-microscope"></i>
+                <span>الحكيم الطبية</span>
+            </div>
+
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="#packages">الباقات</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="header-btns">
+                    <button class="btn btn-outline" style="padding: 10px 18px;">En</button>
+                    <button class="btn btn-primary btn-sm"><i class="fas fa-file-medical"></i> <span
+                            class="hide-mobile">النتائج</span></button>
+                </div>
+                <!-- Mobile Toggle -->
+                <button class="mobile-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <i class="fas fa-microscope"></i>
+                <span>الحكيم الطبية</span>
+            </div>
+            <button class="close-mobile-menu"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="#packages">تحاليل وعروض</a></li>
+            <li><a href="services.html">جميع الخدمات</a></li>
+            <li><a href="about.html">قصتنا</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+            <button class="btn btn-primary btn-lg" style="width: 100%;">حجز موعد الآن</button>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="luxury-badge"
+                    style="margin-bottom: 20px; color: var(--primary); font-weight: 900; letter-spacing: 2px; font-size: 0.8rem;">
+                    ثقة • جودة • دقة</div>
+                <h1>مستقبلك يبدأ بـ <span>صحة أفضل</span></h1>
+                <p>نحن في مختبرات الحكيم الطبية ندمج الابتكار العلمي مع الرعاية الإنسانية لتوفير أدق النتائج المخبرية.
+                    صحتك هي أثمن ما تملك، ونحن هنا لنحميها.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg">
+                        <i class="fas fa-house-medical"></i> حجز زيارة منزلية
+                    </button>
+                    <button class="btn btn-outline btn-lg">
+                        تصفح العروض
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="assets/hero.png" alt="Medical Lab">
+                <div class="floating-card doctor-card">
+                    <i class="fas fa-user-doctor" style="color: var(--primary);"></i>
+                    <div>
+                        <strong style="display: block;">نخبة الأطباء</strong>
+                        <small>استشارات متخصصة</small>
+                    </div>
+                </div>
+                <div class="floating-card stats-card">
+                    <i class="fas fa-check-circle" style="color: var(--secondary);"></i>
+                    <div>
+                        <strong style="display: block;">نتائج معتمدة</strong>
+                        <small>دقة تزيد عن 99.9%</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <div class="section" style="padding: 0 10%; margin-top: -60px;">
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <h2>+1.5k</h2>
+                    <p>نوع من التحاليل</p>
+                </div>
+                <div class="stat-item">
+                    <h2>+500k</h2>
+                    <p>عميل سنوياً</p>
+                </div>
+                <div class="stat-item">
+                    <h2>65</h2>
+                    <p>فرع حول المملكة</p>
+                </div>
+                <div class="stat-item">
+                    <h2>100%</h2>
+                    <p>دقة معتمدة</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Packages Section -->
+        <section class="section" id="packages">
+            <div class="section-title">
+                <span>باقاتنا الحصرية</span>
+                <h2>استثمر في صحتك بذكاء</h2>
+                <p>صممنا باقاتنا لتشمل أدق الفحوصات التي تمنحك صورة حقيقية وشاملة عن حالتك الصحية.</p>
+            </div>
+            <div class="packages-grid">
+                <!-- Package 1 -->
+                <div class="package-card">
+                    <div class="package-img" style="background-image: url('assets/wellness.png');">
+                        <span class="package-badge">الأكثر طلباً</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>باقة الفحص الشامل</h3>
+                        <p>تغطية كاملة لجميع الوظائف الحيوية في الجسم لضمان راحة بالك.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-check"></i> 45 تحليل مخبري</li>
+                            <li><i class="fas fa-check"></i> تقارير مفصلة</li>
+                            <li><i class="fas fa-check"></i> استشارة مجانية</li>
+                        </ul>
+                        <div class="package-footer">
+                            <div class="package-price">499 <span>ريال</span></div>
+                            <button class="btn btn-primary">احجز الآن</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Package 2 -->
+                <div class="package-card">
+                    <div class="package-img"
+                        style="background-image: url('assets/wellness.png'); filter: hue-rotate(90deg);">
+                        <span class="package-badge">صحة المرأة</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>باقة الفحص النسائي</h3>
+                        <p>تحاليل متخصصة للهرمونات، الفيتامينات، وعناصر الدم الأساسية.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-check"></i> 32 تحليل متخصص</li>
+                            <li><i class="fas fa-check"></i> فحص هرمونات</li>
+                            <li><i class="fas fa-check"></i> نتائج سريعة</li>
+                        </ul>
+                        <div class="package-footer">
+                            <div class="package-price">350 <span>ريال</span></div>
+                            <button class="btn btn-primary">احجز الآن</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Package 3 -->
+                <div class="package-card">
+                    <div class="package-img"
+                        style="background-image: url('assets/wellness.png'); filter: hue-rotate(180deg);">
+                    </div>
+                    <div class="package-content">
+                        <h3>باقة الفحص الرياضي</h3>
+                        <p>فحص العظام، الفيتامينات، والمعادن لضمان أفضل أداء رياضي.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-check"></i> 28 تحليل رياضي</li>
+                            <li><i class="fas fa-check"></i> فحص المعادن</li>
+                            <li><i class="fas fa-check"></i> متابعة دورية</li>
+                        </ul>
+                        <div class="package-footer">
+                            <div class="package-price">299 <span>ريال</span></div>
+                            <button class="btn btn-primary">احجز الآن</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Home Visit Section -->
+        <section class="section" style="background: var(--bg);">
+            <div class="home-service">
+                <div class="home-service-visual">
+                    <img src="assets/home_visit.png" alt="Home Visit Service">
+                </div>
+                <div class="home-service-content">
+                    <span style="color: var(--secondary); font-weight: 800; text-transform: uppercase;">نأتي إليك</span>
+                    <h2>الخدمة المنزلية براحة تامة</h2>
+                    <p>نوفر خدمة سحب العينات من المنزل أو المكتب بواسطة طاقم طبي متخصص ومدرب على أعلى المستويات، لنضمن
+                        لك الراحة والخصوصية التامة.</p>
+                    <ul class="package-features" style="margin-bottom: 40px;">
+                        <li><i class="fas fa-check-circle"></i> طاقم طبي مؤهل (ذكور وإناث)</li>
+                        <li><i class="fas fa-check-circle"></i> نتائج دقيقة ترسل لك عبر الجوال</li>
+                        <li><i class="fas fa-check-circle"></i> تغطية لجميع أحياء المدينة</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Smart Search Section -->
+        <section class="section" style="padding-top: 0;">
+            <div class="smart-search-section">
+                <div class="section-title">
+                    <span style="color: rgba(255,255,255,0.6);">محرك البحث الذكي</span>
+                    <h2 style="color: white; margin-bottom: 20px;">ابحث عن تحليلك الخاص</h2>
+                    <p style="color: rgba(255,255,255,0.7);">نوفر قاعدة بيانات ضخمة تشمل أكثر من 1200 فحص
+                        طبي بأدق التفاصيل والأسعار.</p>
+                </div>
+                <div class="search-container">
+                    <input type="text" id="testSearch" placeholder="مثلاً: تحليل فيتامين د، صورة الدم، وظائف الكبد...">
+                    <div id="searchResults"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Home Visit Section -->
+        <section class="section" id="home-visit" style="background: var(--surface-alt);">
+            <div class="app-section home-visit-mode">
+                <div class="app-content">
+                    <div class="section-title" style="text-align: right; margin: 0;">
+                        <span>خدمة متميزة</span>
+                        <h2>المختبر يصل إليك <span>أينما كنت</span></h2>
+                        <p style="margin-top: 20px;">نحن ندرك قيمة وقتك وراحتك، لذلك يوفر لك مختبر الحكيم
+                            خدمة سحب العينات المنزلية بأعلى معايير الأمان والتعقيم على يد طاقم طبي متخصص.
+                        </p>
+                        <ul class="package-features" style="margin: 30px 0;">
+                            <li><i class="fas fa-check-circle"></i> طاقم نسائي ورجالي مدرب</li>
+                            <li><i class="fas fa-check-circle"></i> سحب عينات بدون ألم</li>
+                            <li><i class="fas fa-check-circle"></i> نتائج فورية على الجوال</li>
+                        </ul>
+                        <button class="btn btn-primary btn-lg">احجز زيارتك الآن</button>
+                    </div>
+                </div>
+                <div class="content-visual">
+                    <img src="assets/home_visit.png" alt="Home Visit Service" style="height: 500px;">
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="section">
+            <div class="section-title">
+                <span>لماذا نحن؟</span>
+                <h2>التميز في أدق التفاصيل</h2>
+                <p>نحن لا نقدم مجرد تحاليل، بل نمنحك رؤية علمية دقيقة لنمط حياتك الصحي.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3>أحدث التقنيات</h3>
+                    <p>نستخدم أحدث أجهزة التحليل الآلي في العالم لضمان سرعة ودقة النتائج.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>اعتمادات دولية</h3>
+                    <p>حاصلون على أعلى شهادات الجودة العالمية (ISO) والاعتمادات الطبية المحلية.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>فريق استشاري</h3>
+                    <p>نخبة من الاستشاريين في الكيمياء الحيوية والأحياء الدقيقة لضمان جودة التقارير.</p>
+                </div>
+            </div>
+        </section>
+        </section>
+
+        <!-- App Section -->
+        <section class="section" style="padding: 0;">
+            <div class="app-section">
+                <div class="app-content">
+                    <div class="section-title" style="text-align: right; margin: 0;">
+                        <span style="color: rgba(255,255,255,0.7);">الخدمات الرقمية</span>
+                        <h2 style="color: white;">صحتك بين يديك <span>بضغطة واحدة</span></h2>
+                        <p style="color: rgba(255,255,255,0.8); margin-top: 20px;">تطبيق الحكيم يمنحك وصولاً مباشراً
+                            لنتائج تحاليلك، عروضنا الحصرية، وحجز المواعيد بكل سهولة.</p>
+                        <ul class="package-features" style="margin: 40px 0; color: white;">
+                            <li><i class="fas fa-check-circle" style="color: var(--accent);"></i> تصفح النتائج بالرسم
+                                البياني</li>
+                            <li><i class="fas fa-check-circle" style="color: var(--accent);"></i> استشارات مجانية عن بعد
+                            </li>
+                            <li><i class="fas fa-check-circle" style="color: var(--accent);"></i> تنبيهات دورية للفحوصات
+                            </li>
+                        </ul>
+                        <div class="store-links">
+                            <a href="#" class="btn btn-white"><i class="fab fa-apple"></i> App Store</a>
+                            <a href="#" class="btn btn-white"><i class="fab fa-google-play"></i> Play Store</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="app-visual">
+                    <img src="assets/about_hero.png" alt="App Preview">
+                </div>
+            </div>
+        </section>
+
+        <!-- Branches Section -->
+        <section class="section" id="locations">
+            <div class="section-title">
+                <span>تغطية واسعة</span>
+                <h2>فروعنا حول المملكة</h2>
+                <p>نحن بالقرب منك دائماً، تفضل بزيارة أقرب فرع إليك لتجربة خدماتنا المتميزة.</p>
+            </div>
+            <div class="branches-wrapper">
+                <div class="branches-scroll">
+                    <div class="branch-item active">
+                        <h4>فرع المدينة - الإدارة</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> حكيم سنتر، طريق الحزام</p>
+                        <p><i class="fas fa-clock"></i> يعمل على مدار الساعة</p>
+                    </div>
+                    <div class="branch-item">
+                        <h4>فرع الرياض - السليمانية</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> طريق الملك عبد العزيز</p>
+                        <p><i class="fas fa-clock"></i> 8:00 ص - 11:00 م</p>
+                    </div>
+                    <div class="branch-item">
+                        <h4>فرع جدة - الحمراء</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> شارع فلسطين، مركز الهدى</p>
+                        <p><i class="fas fa-clock"></i> 8:00 ص - 10:00 م</p>
+                    </div>
+                </div>
+                <div class="map-container" style="min-height: 500px;">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3630.906967733457!2d39.6052733!3d24.47596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15b227c2f6d5e1f7%3A0xef74a5e30b0b0a8!2zSGFrZWVtIENlbnRlciAtINmF2LHZg9iyINin2YTYrdmD2YrZhQ!5e0!3m2!1sar!2ssa!4v1705664152345!5m2!1sar!2ssa"
+                        width="100%" height="100%" style="border:0; display: block;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal-overlay">
+        <div class="modal-card">
+            <span class="close-modal"
+                style="position: absolute; top: 40px; left: 40px; cursor: pointer; font-size: 2rem; color: var(--text-light);"><i
+                    class="fas fa-times"></i></span>
+            <div class="section-title" style="text-align: right; margin-bottom: 40px;">
+                <span>طلب خدمة</span>
+                <h2 style="font-size: 2.5rem;">حجز زيارة منزلية</h2>
+                <p>يرجى تعبئة البيانات التالية وسيقوم فريقنا بالتواصل معكم فوراً.</p>
+            </div>
+            <form id="bookingForm" class="booking-form">
+                <div class="form-group full-width">
+                    <label style="display: block; margin-bottom: 12px; font-weight: 800;">الاسم الكامل</label>
+                    <input type="text"
+                        style="width: 100%; padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border); background: var(--surface-alt); font-size: 1rem;"
+                        placeholder="أدخل اسمك الكريم" required>
+                </div>
+                <div class="form-group">
+                    <label style="display: block; margin-bottom: 12px; font-weight: 800;">رقم الجوال</label>
+                    <input type="tel"
+                        style="width: 100%; padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border); background: var(--surface-alt); font-size: 1rem;"
+                        placeholder="05xxxxxxxx" required>
+                </div>
+                <div class="form-group">
+                    <label style="display: block; margin-bottom: 12px; font-weight: 800;">المدينة</label>
+                    <select
+                        style="width: 100%; padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border); background: var(--surface-alt); font-size: 1rem; appearance: none;">
+                        <option>المدينة المنورة</option>
+                        <option>الرياض</option>
+                        <option>جدة</option>
+                        <option>الدمام</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg full-width" style="padding: 25px;">تأكيد
+                    طلب الزيارة</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-main">
+            <div class="footer-col brand-col">
+                <div class="logo" style="color: white; margin-bottom: 35px; font-size: 2rem;">
+                    <i class="fas fa-microscope"></i>
+                    <span>الحكيم الطبية</span>
+                </div>
+                <p style="opacity: 0.7; font-size: 1.1rem; max-width: 400px; line-height: 1.8;">نمنحك الثقة من خلال
+                    الدقة. مختبرات الحكيم الطبية هي شريكك المعتمد في رحلة الحفاظ على صحتك بأعلى المعايير العالمية.</p>
+                <div
+                    style="margin-top: 40px; padding: 20px; border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-md); display: inline-flex; align-items: center; gap: 15px;">
+                    <img src="https://hakeemlabs.com/images/sultan_medica.png" alt="Sultan Medica"
+                        style="height: 40px; filter: brightness(0) invert(1);">
+                    <div style="font-size: 0.8rem; opacity: 0.6;">عضو في مجموعة<br>سلطان ميديكا العالمية</div>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="#home-visit">الزيارات المنزلية</a></li>
+                    <li><a href="#">سياسة الخصوصية</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <ul class="footer-links">
+                    <li style="display: flex; gap: 15px; align-items: center;"><i class="fas fa-phone"
+                            style="color: var(--primary);"></i> 920001234</li>
+                    <li style="display: flex; gap: 15px; align-items: center;"><i class="fas fa-envelope"
+                            style="color: var(--primary);"></i> info@hakeemlabs.com</li>
+                    <li style="display: flex; gap: 15px; align-items: center;"><i class="fas fa-map-marker-alt"
+                            style="color: var(--primary);"></i> المدينة المنورة، حكيم سنتر</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تابعنا</h4>
+                <div style="display: flex; gap: 20px; font-size: 1.8rem;">
+                    <a href="#" style="color: white; opacity: 0.5; transition: var(--transition);"><i
+                            class="fab fa-twitter"></i></a>
+                    <a href="#" style="color: white; opacity: 0.5; transition: var(--transition);"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="#" style="color: white; opacity: 0.5; transition: var(--transition);"><i
+                            class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 جميع الحقوق محفوظة لمختبرات الحكيم الطبية - Sultan Medica™
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدماتنا | مختبرات الحكيم الطبية</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-microscope"></i>
+                <span>الحكيم الطبية</span>
+            </div>
+
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="index.html#packages">الباقات</a></li>
+                    <li><a href="services.html" class="active">خدماتنا</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="header-btns">
+                    <button class="btn btn-outline" style="padding: 10px 18px;">En</button>
+                    <button class="btn btn-primary btn-sm"><i class="fas fa-file-medical"></i> <span
+                            class="hide-mobile">النتائج</span></button>
+                </div>
+                <!-- Mobile Toggle -->
+                <button class="mobile-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <i class="fas fa-microscope"></i>
+                <span>الحكيم الطبية</span>
+            </div>
+            <button class="close-mobile-menu"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="#packages">تحاليل وعروض</a></li>
+            <li><a href="services.html">جميع الخدمات</a></li>
+            <li><a href="about.html">قصتنا</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+            <button class="btn btn-primary btn-lg" style="width: 100%;">حجز موعد الآن</button>
+        </div>
+    </div>
+
+    <main>
+        <section class="section" style="padding-top: 180px;">
+            <div class="section-title">
+                <span>أقسامنا الطبية</span>
+                <h2>تخصصات تعزز <span>دقة التشخيص</span></h2>
+                <p>نجمع بين الخبرة العلمية وأحدث التجهيزات التقنية لتوفير رعاية تشخيصية متكاملة لجميع مرضانا.</p>
+            </div>
+
+            <div class="packages-grid">
+                <!-- Biochemistry -->
+                <div class="package-card">
+                    <div class="package-img" style="background-image: url('assets/tests_bg.png');">
+                        <span class="package-badge">قسم متطور</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>الكيمياء الحيوية السريرية</h3>
+                        <p>قياس دقيق للإنزيمات والهرمونات باستخدام أحدث أنظمة التحليل الآلية.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-microscope"></i> الكيمياء الحيوية المتقدمة</li>
+                            <li><i class="fas fa-vial"></i> فحص وظائف الأعضاء</li>
+                            <li><i class="fas fa-dna"></i> تحليل غازات الدم</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <button class="btn btn-primary" style="width: 100%;">استكشف الفحوصات</button>
+                    </div>
+                </div>
+
+                <!-- Molecular Biology -->
+                <div class="package-card">
+                    <div class="package-img" style="background-image: url('assets/hero.png');">
+                        <span class="package-badge">وحدة الوراثة</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>البيولوجيا الجزيئية والوراثة</h3>
+                        <p>تشخيص متقدم للأمراض الوراثية والفيروسية بتقنيات الـ DNA والـ PCR.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-dna"></i> الكشف عن الطفرات الوراثية</li>
+                            <li><i class="fas fa-virus"></i> التشخيص الجزيئي للفيروسات</li>
+                            <li><i class="fas fa-fingerprint"></i> الوراثة البشرية</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <button class="btn btn-outline" style="width: 100%;">المزيد عن القسم</button>
+                    </div>
+                </div>
+
+                <!-- Haematology -->
+                <div class="package-card">
+                    <div class="package-img" style="background-image: url('assets/wellness.png');">
+                        <span class="package-badge">أمراض الدم</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>الهيماتولوجيا والتجلط</h3>
+                        <p>دراسة شاملة لخلايا الدم وتشخيص فقر الدم واضطرابات التخثر بدقة عالية.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-droplet"></i> صورة الدم الكاملة</li>
+                            <li><i class="fas fa-shield-heart"></i> دراسة عوامل التجلط</li>
+                            <li><i class="fas fa-bacteria"></i> ترحيل الهيموجلوبين</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <button class="btn btn-primary" style="width: 100%;">فحوصات الدم</button>
+                    </div>
+                </div>
+
+                <!-- Histopathology -->
+                <div class="package-card">
+                    <div class="package-img" style="background-image: url('assets/about_hero.png');">
+                        <span class="package-badge">التشخيص النسيجي</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>الأنسجة والخلايا</h3>
+                        <p>تحليل الخزعات للكشف المبكر عن الأورام تحت إشراف نخبة من الاستشاريين.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-microscope"></i> فحص الخزعات الجراحي</li>
+                            <li><i class="fas fa-eye"></i> الصبغات المناعية</li>
+                            <li><i class="fas fa-notes-medical"></i> فحوصات لطاخة عنق الرحم</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <button class="btn btn-outline" style="width: 100%;">المزيد</button>
+                    </div>
+                </div>
+
+                <!-- Water testing -->
+                <div class="package-card">
+                    <div class="package-img" style="background-image: url('assets/home_visit.png');">
+                        <span class="package-badge">السلامة البيئية</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>قسم فحص المياه</h3>
+                        <p>ضمان سلامة وجودة المياه وفقاً للمعايير الصحية والبيئية العالمية.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-faucet-drip"></i> التحليل الكيميائي للمياه</li>
+                            <li><i class="fas fa-bugs"></i> التحليل البكتيري للمياه</li>
+                            <li><i class="fas fa-swimming-pool"></i> فحص مياه المسابح</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <button class="btn btn-primary" style="width: 100%;">طلب تحليل مياه</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section" style="background: var(--surface-alt);">
+            <div class="section-title">
+                <span>تساؤلات شائعة</span>
+                <h2>كل ما تود معرفته</h2>
+                <p>إجابات شفافة حول خدماتنا لنوفر عليك الوقت والجهد في الحصول على المعلومة.</p>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto; display: grid; gap: 30px;">
+                <div class="feature-card">
+                    <h4 style="margin-bottom: 20px; color: var(--primary);">ما هي رؤية مختبرات الحكيم؟</h4>
+                    <p>رؤيتنا هي أن نكون المرجع الأول والمتطور للتحاليل الطبية في المنطقة، مع الالتزام التام بأعلى
+                        معايير الجودة والدقة العالمية التي تخدم صحة المجتمع.</p>
+                </div>
+                <div class="feature-card">
+                    <h4 style="margin-bottom: 20px; color: var(--primary);">هل تغطي خدماتكم مناطق خارج المملكة؟</h4>
+                    <p>نعم، من خلال شبكة تعاوننا الدولي، نخدم شركاءنا في الأردن وسوريا والكويت وليبيا والعراق، مما يضمن
+                        وصول خبراتنا المتميزة لأوسع نطاق ممكن.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-main">
+            <div class="footer-col" style="grid-column: span 1.5;">
+                <div class="logo" style="color: white; margin-bottom: 35px; font-size: 2rem;">
+                    <i class="fas fa-microscope"></i>
+                    <span>الحكيم الطبية</span>
+                </div>
+                <p style="opacity: 0.7; font-size: 1.1rem; max-width: 400px; line-height: 1.8;">نمنحك الثقة من خلال
+                    الدقة. مختبرات الحكيم الطبية هي شريكك المعتمد في رحلة الحفاظ على صحتك بأعلى المعايير العالمية.</p>
+                <div
+                    style="margin-top: 40px; padding: 20px; border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-md); display: inline-flex; align-items: center; gap: 15px;">
+                    <img src="https://hakeemlabs.com/images/sultan_medica.png" alt="Sultan Medica"
+                        style="height: 40px; filter: brightness(0) invert(1);">
+                    <div style="font-size: 0.8rem; opacity: 0.6;">عضو في مجموعة<br>سلطان ميديكا العالمية</div>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="index.html#home-visit">الزيارات المنزلية</a></li>
+                    <li><a href="#">سياسة الخصوصية</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <ul class="footer-links">
+                    <li style="display: flex; gap: 15px; align-items: center;"><i class="fas fa-phone"
+                            style="color: var(--primary);"></i> 920001234</li>
+                    <li style="display: flex; gap: 15px; align-items: center;"><i class="fas fa-envelope"
+                            style="color: var(--primary);"></i> info@hakeemlabs.com</li>
+                    <li style="display: flex; gap: 15px; align-items: center;"><i class="fas fa-map-marker-alt"
+                            style="color: var(--primary);"></i> المدينة المنورة، حكيم سنتر</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تابعنا</h4>
+                <div style="display: flex; gap: 20px; font-size: 1.8rem;">
+                    <a href="#" style="color: white; opacity: 0.5; transition: var(--transition);"><i
+                            class="fab fa-twitter"></i></a>
+                    <a href="#" style="color: white; opacity: 0.5; transition: var(--transition);"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="#" style="color: white; opacity: 0.5; transition: var(--transition);"><i
+                            class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 جميع الحقوق محفوظة لمختبرات الحكيم الطبية - Sultan Medica™
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
