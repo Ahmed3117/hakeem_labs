@@ -16,8 +16,7 @@
     <header id="header">
         <div class="header-container">
             <div class="logo">
-                <i class="fas fa-microscope"></i>
-                <span>الحكيم الطبية</span>
+                <img src="assets/logo.png" alt="الحكيم الطبية">
             </div>
 
             <nav class="desktop-nav">
@@ -50,8 +49,7 @@
     <div class="mobile-menu-overlay" id="mobileMenu">
         <div class="mobile-menu-header">
             <div class="logo">
-                <i class="fas fa-microscope"></i>
-                <span>الحكيم الطبية</span>
+                <img src="assets/logo.png" alt="الحكيم الطبية">
             </div>
             <button class="close-mobile-menu"><i class="fas fa-times"></i></button>
         </div>
@@ -68,64 +66,65 @@
     </div>
 
     <main>
-        <!-- Hero Section -->
-        <section class="hero" id="home">
-            <div class="hero-content">
-                <div class="luxury-badge"
-                    style="margin-bottom: 20px; color: var(--primary); font-weight: 900; letter-spacing: 2px; font-size: 0.8rem;">
-                    ثقة • جودة • دقة</div>
-                <h1>مستقبلك يبدأ بـ <span>صحة أفضل</span></h1>
-                <p>نحن في مختبرات الحكيم الطبية ندمج الابتكار العلمي مع الرعاية الإنسانية لتوفير أدق النتائج المخبرية.
-                    صحتك هي أثمن ما تملك، ونحن هنا لنحميها.</p>
-                <div class="hero-actions">
-                    <button class="btn btn-primary btn-lg">
-                        <i class="fas fa-house-medical"></i> حجز زيارة منزلية
-                    </button>
-                    <button class="btn btn-outline btn-lg">
-                        تصفح العروض
-                    </button>
-                </div>
+        <!-- Hero Section - Cinematic Immersive Redesign -->
+        <section class="hero-immersive" id="home">
+            <div class="hero-bg-wrapper">
+                <div class="hero-overlay"></div>
+                <img src="assets/hero.png" alt="Lab Background" class="hero-bg-img">
             </div>
-            <div class="hero-visual">
-                <img src="assets/hero.png" alt="Medical Lab">
-                <div class="floating-card doctor-card">
-                    <i class="fas fa-user-doctor" style="color: var(--primary);"></i>
-                    <div>
-                        <strong style="display: block;">نخبة الأطباء</strong>
-                        <small>استشارات متخصصة</small>
+
+            <div class="hero-container">
+                <div class="hero-content-center">
+                    <div class="luxury-pill">
+                        <i class="fas fa-star"></i> المصداقية الأولى في المملكة
+                    </div>
+                    <h1 class="hero-title-large">
+                        دقة تتجاوز <span>التوقعات</span><br>
+                        لرعاية تلمس <span>القلوب</span>
+                    </h1>
+                    <p class="hero-desc">
+                        نقدم مفهوماً جديداً للمختبرات الطبية، حيث تتناغم التكنولوجيا فائقة التطور مع الرفاهية المطلقة
+                        لراحتك.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-glow">
+                            <span class="btn-text">حجز موعد VIP</span>
+                            <span class="btn-icon"><i class="fas fa-arrow-left"></i></span>
+                        </button>
+                        <button class="btn btn-glass">
+                            <span class="btn-text">اكتشف خدماتنا</span>
+                        </button>
                     </div>
                 </div>
-                <div class="floating-card stats-card">
-                    <i class="fas fa-check-circle" style="color: var(--secondary);"></i>
-                    <div>
-                        <strong style="display: block;">نتائج معتمدة</strong>
-                        <small>دقة تزيد عن 99.9%</small>
+
+                <!-- Integrated Glass Stats -->
+                <div class="hero-footer-glass">
+                    <div class="glass-stat">
+                        <strong class="counter">+1.5k</strong>
+                        <span>نوع تحليل</span>
+                    </div>
+                    <div class="glass-separator"></div>
+                    <div class="glass-stat">
+                        <strong class="counter">+500k</strong>
+                        <span>عميل سعيد</span>
+                    </div>
+                    <div class="glass-separator"></div>
+                    <div class="glass-stat">
+                        <strong class="counter">99.9%</strong>
+                        <span>دقة النتائج</span>
+                    </div>
+                    <div class="glass-separator"></div>
+                    <div class="glass-stat">
+                        <strong class="counter">24/7</strong>
+                        <span>خدمة متواصلة</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Stats Section -->
-        <div class="section" style="padding: 0 10%; margin-top: -60px;">
-            <div class="stats-bar">
-                <div class="stat-item">
-                    <h2>+1.5k</h2>
-                    <p>نوع من التحاليل</p>
-                </div>
-                <div class="stat-item">
-                    <h2>+500k</h2>
-                    <p>عميل سنوياً</p>
-                </div>
-                <div class="stat-item">
-                    <h2>65</h2>
-                    <p>فرع حول المملكة</p>
-                </div>
-                <div class="stat-item">
-                    <h2>100%</h2>
-                    <p>دقة معتمدة</p>
-                </div>
-            </div>
-        </div>
+        <!-- Spacer for Layout Flow -->
+        <div style="height: 60px;"></div>
 
         <!-- Packages Section -->
         <section class="section" id="packages">
@@ -398,16 +397,14 @@
     <footer>
         <div class="footer-main">
             <div class="footer-col brand-col">
-                <div class="logo" style="color: white; margin-bottom: 35px; font-size: 2rem;">
-                    <i class="fas fa-microscope"></i>
-                    <span>الحكيم الطبية</span>
+                <div class="footer-logos">
+                    <img src="assets/logo.png" alt="Logo 1">
                 </div>
                 <p style="opacity: 0.7; font-size: 1.1rem; max-width: 400px; line-height: 1.8;">نمنحك الثقة من خلال
                     الدقة. مختبرات الحكيم الطبية هي شريكك المعتمد في رحلة الحفاظ على صحتك بأعلى المعايير العالمية.</p>
-                <div
-                    style="margin-top: 40px; padding: 20px; border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-md); display: inline-flex; align-items: center; gap: 15px;">
-                    <img src="https://hakeemlabs.com/images/sultan_medica.png" alt="Sultan Medica"
-                        style="height: 40px; filter: brightness(0) invert(1);">
+                <div style="display: flex; align-items: center; gap: 15px;height: 100px;">
+                    <img src="assets/logo2.png" alt="Sultan Medica"
+                        style="height: 65px; filter: brightness(0) invert(1);">
                     <div style="font-size: 0.8rem; opacity: 0.6;">عضو في مجموعة<br>سلطان ميديكا العالمية</div>
                 </div>
             </div>
@@ -445,6 +442,25 @@
         </div>
         <div class="footer-bottom">
             &copy; 2026 جميع الحقوق محفوظة لمختبرات الحكيم الطبية - Sultan Medica™
+        </div>
+
+        <!-- Floating Actions -->
+        <div class="floating-actions">
+            <!-- WhatsApp Button -->
+            <a href="https://wa.me/966500000000" class="whatsapp-btn" target="_blank" title="تواصل عبر الواتساب">
+                <i class="fab fa-whatsapp"></i>
+                <span class="btn-tooltip">تحدث معنا</span>
+            </a>
+
+            <!-- Scroll Buttons -->
+            <div class="scroll-buttons">
+                <button id="scrollToTop" class="scroll-btn" title="العودة للأعلى">
+                    <i class="fas fa-chevron-up"></i>
+                </button>
+                <button id="scrollToBottom" class="scroll-btn" title="الذهاب للأسفل">
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
         </div>
     </footer>
 

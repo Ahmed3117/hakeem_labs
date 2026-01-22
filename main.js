@@ -40,34 +40,92 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // 3. Booking Modal Interface
-    const modal = document.getElementById('bookingModal');
-    const closeBtn = document.querySelector('.close-modal');
+    const ensureModalExists = () => {
+        let modal = document.getElementById('bookingModal');
+        if (!modal) {
+            modal = document.createElement('div');
+            modal.id = 'bookingModal';
+            modal.className = 'modal-overlay';
+            modal.innerHTML = `
+                <div class="modal-card">
+                    <span class="close-modal" style="position: absolute; top: 40px; left: 40px; cursor: pointer; font-size: 2rem; color: var(--text-light);">
+                        <i class="fas fa-times"></i>
+                    </span>
+                    <div class="section-title" style="text-align: right; margin-bottom: 40px;">
+                        <span>طلب خدمة</span>
+                        <h2 style="font-size: 2.5rem;">حجز زيارة منزلية</h2>
+                        <p>يرجى تعبئة البيانات التالية وسيقوم فريقنا بالتواصل معكم فوراً.</p>
+                    </div>
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-group full-width">
+                            <label style="display: block; margin-bottom: 12px; font-weight: 800;">الاسم الكامل</label>
+                            <input type="text" style="width: 100%; padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border); background: var(--surface-alt); font-size: 1rem;" placeholder="أدخل اسمك الكريم" required>
+                        </div>
+                        <div class="form-group">
+                            <label style="display: block; margin-bottom: 12px; font-weight: 800;">رقم الجوال</label>
+                            <input type="tel" style="width: 100%; padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border); background: var(--surface-alt); font-size: 1rem;" placeholder="05xxxxxxxx" required>
+                        </div>
+                        <div class="form-group">
+                            <label style="display: block; margin-bottom: 12px; font-weight: 800;">المدينة</label>
+                            <select style="width: 100%; padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border); background: var(--surface-alt); font-size: 1rem; appearance: none;">
+                                <option>المدينة المنورة</option>
+                                <option>الرياض</option>
+                                <option>جدة</option>
+                                <option>الدمام</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg full-width" style="padding: 25px;">تأكيد طلب الزيارة</button>
+                    </form>
+                </div>
+            `;
+            document.body.appendChild(modal);
+        }
+        return modal;
+    };
 
-    // Auto-bind any button with text 'حجز' or 'زيارة'
+    const modal = ensureModalExists();
+    const closeBtn = modal.querySelector('.close-modal');
+
+    // Auto-bind any button with text 'حجز' or 'زيارة' or 'طلب', AND search results
     document.addEventListener('click', (e) => {
-        const target = e.target.closest('.btn');
-        if (target && (target.innerText.includes('حجز') || target.innerText.includes('زيارة'))) {
-            e.preventDefault();
-            if (modal) {
+        const btn = e.target.closest('.btn');
+        const searchItem = e.target.closest('.search-item');
+
+        if ((btn && (btn.textContent.includes('حجز') || btn.textContent.includes('زيارة') || btn.textContent.includes('طلب'))) || searchItem) {
+            if (!e.target.closest('form') || searchItem) {
+                e.preventDefault();
                 modal.classList.add('active');
                 document.body.style.overflow = 'hidden';
             }
         }
-    });
 
-    if (closeBtn) {
-        closeBtn.onclick = () => {
+        // Close logic
+        if (e.target.closest('.close-modal') || e.target === modal) {
             modal.classList.remove('active');
             document.body.style.overflow = 'auto';
-        };
-    }
+        }
+    });
 
-    if (modal) {
-        window.onclick = (e) => {
-            if (e.target === modal) {
-                closeBtn.onclick();
-            }
-        };
+    // Form submission handle
+    const bookingForm = document.getElementById('bookingForm');
+    if (bookingForm) {
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = bookingForm.querySelector('button[type="submit"]');
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري الإرسال...';
+
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fas fa-check"></i> تم التقديم بنجاح';
+                btn.style.background = 'var(--secondary-gradient)';
+                setTimeout(() => {
+                    modal.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                    bookingForm.reset();
+                    btn.innerHTML = 'تأكيد طلب الزيارة';
+                    btn.style.background = '';
+                }, 2000);
+            }, 1500);
+        });
     }
 
     // 4. Branch Switcher Interactive logic
@@ -159,4 +217,43 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    // 8. Scroll to Top/Bottom Logic
+    const scrollTopBtn = document.getElementById('scrollToTop');
+    const scrollBottomBtn = document.getElementById('scrollToBottom');
+
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+            scrollTopBtn.classList.add('visible');
+        } else {
+            scrollTopBtn.classList.remove('visible');
+        }
+
+        // Hide "Bottom" button when reaching the footer
+        const scrollHeight = document.documentElement.scrollHeight;
+        const windowHeight = window.innerHeight;
+        const scrollPosition = window.scrollY + windowHeight;
+
+        if (scrollPosition > scrollHeight - 100) {
+            scrollBottomBtn.style.opacity = '0';
+            scrollBottomBtn.style.pointerEvents = 'none';
+        } else {
+            scrollBottomBtn.style.opacity = '0.8';
+            scrollBottomBtn.style.pointerEvents = 'auto';
+        }
+    });
+
+    scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+
+    scrollBottomBtn.addEventListener('click', () => {
+        window.scrollTo({
+            top: document.documentElement.scrollHeight,
+            behavior: 'smooth'
+        });
+    });
 });
